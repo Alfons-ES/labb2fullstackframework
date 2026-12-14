@@ -5,6 +5,9 @@ Hantering av data sker via en REST-webbtjänst med full CRUD-funktionalitet (Cre
 Video:
 https://youtu.be/-97ts2kNuVU
 
+Ladda hem projektet och med hjälp av program som tex postman kan du använda kommandonen nedan för att testköra programmet.
+GET för http://localhost:3000/books ger tex allt som finns i databasen. Med PUT behöver du skriva det som ska in. name: "LOTR" tex.
+
 commandon: 
 GET alla 
 http://localhost:3000/books
